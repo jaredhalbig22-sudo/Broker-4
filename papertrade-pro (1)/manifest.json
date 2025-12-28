@@ -1,0 +1,16 @@
+{
+  "short_name": "PaperTrade",
+  "name": "PaperTrade Pro",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1f2937",
+  "background_color": "#111827",
+  "orientation": "portrait"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "PaperTrade Pro",
+  "description": "Ein simulierter Broker für Aktien, ETFs und Krypto mit echtem Marktbezug und Dividenden-Tracking.",
+  "requestFramePermissions": []
+}
